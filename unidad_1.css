@@ -1,0 +1,123 @@
+*{
+	margin: 0;
+	padding:0;
+}
+
+.header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 15px 40px;
+	background : linear-gradient(90deg, #9c52ff, #dbc0ff);
+
+}
+
+.div_img{
+
+	display: flex;
+	align-items:center;
+	gap: 20px;
+	
+
+}
+
+.img{ 
+	height: 60px;
+	width:auto;
+ }
+
+ .menu ul{
+ 	list-style: none;
+ 	display:flex;
+ 	gap: 30px;
+ }
+
+
+ .menu ul li a {
+ text-decoration:none ;
+ color:#FFFFFF;
+ font-weight: bold;
+ padding:8px 12px;
+ border-radius: 5px;
+ transition: all 0.3 ease;
+ font-family: "Century Gothic";
+ }
+
+.enmedio {
+    text-align: center;
+	color: #FFFFFF;
+}
+
+.menu ul li a:hover{
+	background-color: rgba(255,255,255,0.2);
+	color:#6d00ff;
+	transform: scale(1.05);
+}
+
+
+.section_pri{
+	width:90%;
+	max-width: 1000px;
+	margin: 50px auto;
+	text-align: center;
+} 
+
+.section_pri h2 {
+	font-size:30px;
+	color: #003346;
+	margin-bottom:30px;
+	border-bottom:3px solid color #003366; 
+	display: inline-block;
+	padding-bottom: 5px;
+}
+
+.estructura{
+	background: #f8f9fa;
+	padding: 20px;
+	margin:20px 0;
+	border-radius:12px;
+	box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+	text-align: left;
+	transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.estructura:hover{
+	transfrom:traslateY(-5px);
+	box-shadow:0 6px 12px rgba(0,0,0,0.2);
+}
+
+.estructura h3 {
+	color: #6d00ff;
+	line-height: 1.6; 
+	font-size: 23px;
+	font-family:"Century Gothic";
+
+}
+.estructura p {
+	color: #333;
+	line-height: 1.6;
+	font-size: 18px;
+	font-family:"Century Gothic";
+}
+
+.section_footer{
+	background: linear-gradient(90deg, #9c52ff, #dbc0ff);
+	color: #fff;
+	text-align: center;
+	padding: 30px 20px ;
+	margin top: 40px;
+	display: flex;
+	flex-direction:column;
+	align-items: center;
+	gap: 12px;
+}
+
+
+
+.footer_name{
+	margin-bottom: 15px;
+	font-size: 20px;
+	font-family: "Century Gothic";
+    color: black;
+
+}

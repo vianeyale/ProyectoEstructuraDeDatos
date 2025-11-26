@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name=" author" content="Vianey Alejandra Yañez Lemus" />
+
+    <link rel="icon" href ="imagenes/icono.ico">
+    <link rel="stylesheet" type="text/css" href="unidad_3.css">
+    <title>Estructura de datos</title>
+</head>
+<body>
+    <header class="header">
+        <div class ="div_img">
+            <img class="img" src ="imagenes/utn.png">
+            <img class="img" src ="imagenes/ITIID.png">
+        </div>
+        <nav class="menu">
+            <ul> 
+                <li> <a href = "unidad_1.html"> Unidad 1 </a> </li>
+                <li> <a href = "unidad_2.html"> Unidad 2 </a> </li>
+                <li> <a href = "index.html"> Inicio </a> </li>
+            </ul>
+        </nav>
+    </header>
+    <section class="section_pri">
+            <h2> Pilas, Colas y Arboles </h2>
+            <div class="estructura">
+                <h3> Pilas (Stacks) </h3>
+                <p>
+                    - Concepto: estructura LIFO (Last In, First Out), el último elemento en entrar es el primero en salir. <br>
+                    Operaciones principales: <br>
+                    - push: insertar un elemento en la pila. <br>
+                    - pop: eliminar el elemento superior. <br>
+                    - top: acceder al elemento superior. <br>
+                    - Notación: puede referirse a la notación polaca o notación postfija/prefija usada en algoritmos numéricos. 
+                    <h3> Explicacion </h3>
+                    <p>
+                        - pila.push(valor) -> inserta arriba. <br>
+                        - pila.pop() -> elimina el de arriba. <br>
+                        - pila.top() -> devuelve el de arriba sin quitarlo. <br>
+                        - pila.empty() -> verifica si está vacía.
+                    </p>
+                    <video width="500" controls>
+                        <source src="videos/Pilas.mp4" type="video/mp4">
+                    </video>
+                </p>
+            </div>
+            <div class="estructura">
+                <h3> Colas (Queues) </h3>
+                <p>
+                    Una cola funciona con el principio FIFO (First In, First Out) el primer elemento en entrar es el primero en salir. <br>
+                    Tipos de colas: <br>
+                    - Simples: FIFO (First In, First Out). <br>
+                    - Circulares: el último elemento se conecta con el primero. <br>
+                    - De prioridad: cada elemento tiene una prioridad y se atiende según ella. <br>
+                    <h3> Operaciones basicas </h3>
+                    <p>
+                        - push: insertar al final. <br>
+                        - pop: eliminar al frente. <br>
+                        - front: muestra el primer elemento. <br>
+                        - back: muestra el último elemento. 
+                    </p>
+                    <h3> Explicacion </h3>
+                    <p>
+                        - cola.push(valor) -> agrega al final. <br>
+                        - cola.pop() -> elimina el primero. <br>
+                        - cola.front() -> muestra el primero. <br>
+                        - cola.back() -> muestra el último.
+                    </p>
+                    <h3> Tipos de colas </h3>
+                    <p>
+                        - Simples: como el ejemplo anterior. <br>
+                        - Circulares: el final se conecta con el inicio (útil para ahorrar memoria). <br>
+                        - De prioridad: cada elemento tiene una prioridad (se usa priority_queue en C++).
+                    </p>
+                    <video width="400" controls>
+                        <source src="videos/Cola Circular.mp4" type="video/mp4">
+                    </video>
+                    <video width="400" controls>
+                        <source src="videos/Cola de Prioridad.mp4" type="video/mp4">
+                    </video>
+                </p>
+            </div>
+            <div class="estructura">
+                <h3> Arboles </h3>
+                <p>
+                    Un árbol es una estructura jerárquica formada por nodos conectados. <br>
+                    Cada nodo tiene: valor, hijos y un padre (excepto la raíz). <br> 
+                    <h3> Términos básicos. </h3> 
+                    <p>
+                    - Raíz: primer nodo. <br>
+                    - Hijos: nodos conectados hacia abajo. <br>
+                    - Hoja: nodo sin hijos. <br>
+                    - Nivel: posición del nodo en la altura del árbol. 
+                    </p>
+                    <h3> Tipos de Arboles </h3>
+                    <p>
+                    - Arbol General: Los nodos pueden tener cualquier número de hijos. <br>
+                    - Arbol Binario: Cada nodo tiene máximo dos hijos (izquierdo y derecho). <br>
+                    - Arbol Binario de Búsqueda: Arbol binario donde los valores menores van a la izquierda y los valores mayores van a la derecha.
+                    </p>
+                    <h3> Operaciones Basicas. </h3>
+                    <p>
+                    - Buscar: encontrar un valor. <br>
+                    - Insertar: agregar un nodo. <br>
+                    - Eliminar: borrar un nodo (hoja, con 1 hijo o con 2 hijos). <br>
+                    Recorridos: <br>
+                    - Preorden: raíz -> izquierda -> derecha <br>
+                    - Inorden: izquierda -> raíz -> derecha <br>
+                    - Postorden: izquierda -> derecha -> raíz  <br>
+                    - Por niveles (BFS)
+                    </p>
+                    <video width="500" controls>
+                        <source src="videos/Arboles.mp4" type="video/mp4">
+                    </video>
+                </p>
+            </div>
+        </section>
+        <footer class="section_footer">
+            <div class="footer_name">
+                <p> Vianey Alejandra Yañez Lemus  DSM - 41 </p>
+            </div>
+        </footer>
+</body>
+</html>
